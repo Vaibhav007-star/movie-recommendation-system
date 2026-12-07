@@ -1,0 +1,48 @@
+{
+  "total_movies": 4800,
+  "vocab_size": 16000,
+  "svd_dims": 32,
+  "mean_rating": 6.09,
+  "top_genres": [
+    {
+      "genre": "Drama",
+      "count": 2295
+    },
+    {
+      "genre": "Comedy",
+      "count": 1721
+    },
+    {
+      "genre": "Thriller",
+      "count": 1259
+    },
+    {
+      "genre": "Action",
+      "count": 1153
+    },
+    {
+      "genre": "Romance",
+      "count": 890
+    },
+    {
+      "genre": "Adventure",
+      "count": 789
+    },
+    {
+      "genre": "Crime",
+      "count": 695
+    },
+    {
+      "genre": "Science Fiction",
+      "count": 528
+    },
+    {
+      "genre": "Horror",
+      "count": 518
+    },
+    {
+      "genre": "Family",
+      "count": 509
+    }
+  ]
+}
